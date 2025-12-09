@@ -1,0 +1,1310 @@
+[
+  {
+    "code": "88",
+    "name": "F-900",
+    "order": 88,
+    "is_active": true
+  },
+  {
+    "code": "86",
+    "name": "B-1900D",
+    "order": 86,
+    "is_active": true
+  },
+  {
+    "code": "100",
+    "name": "ТУ-214",
+    "order": 28,
+    "is_active": true
+  },
+  {
+    "code": "134",
+    "name": "E-135",
+    "order": 134,
+    "is_active": true
+  },
+  {
+    "code": "78",
+    "name": "B-752",
+    "order": 78,
+    "is_active": true
+  },
+  {
+    "code": "87",
+    "name": "E-190",
+    "order": 87,
+    "is_active": true
+  },
+  {
+    "code": "201",
+    "name": "C-56",
+    "order": 201,
+    "is_active": true
+  },
+  {
+    "code": "891",
+    "name": "RJ 85",
+    "order": 891,
+    "is_active": true
+  },
+  {
+    "code": "85",
+    "name": "SR-2",
+    "order": 85,
+    "is_active": true
+  },
+  {
+    "code": "183",
+    "name": "LJ-55",
+    "order": 183,
+    "is_active": true
+  },
+  {
+    "code": "83",
+    "name": "GLEX",
+    "order": 83,
+    "is_active": true
+  },
+  {
+    "code": "182",
+    "name": "F-2000EX",
+    "order": 182,
+    "is_active": true
+  },
+  {
+    "code": "93",
+    "name": "C-68A",
+    "order": 93,
+    "is_active": true
+  },
+  {
+    "code": "444",
+    "name": "B-747-400",
+    "order": 444,
+    "is_active": true
+  },
+  {
+    "code": "84",
+    "name": "FA7X",
+    "order": 84,
+    "is_active": true
+  },
+  {
+    "code": "222",
+    "name": "Robinson R66",
+    "order": 215,
+    "is_active": true
+  },
+  {
+    "code": "184",
+    "name": "CL-600",
+    "order": 184,
+    "is_active": true
+  },
+  {
+    "code": "225",
+    "name": "МИ-172",
+    "order": 225,
+    "is_active": true
+  },
+  {
+    "code": "214",
+    "name": "737-8GL",
+    "order": 214,
+    "is_active": true
+  },
+  {
+    "code": "90",
+    "name": "MD-82",
+    "order": 90,
+    "is_active": true
+  },
+  {
+    "code": "46",
+    "name": "GLF-4",
+    "order": 46,
+    "is_active": true
+  },
+  {
+    "code": "909",
+    "name": "CRJ200",
+    "order": 109,
+    "is_active": true
+  },
+  {
+    "code": "91",
+    "name": "В-350",
+    "order": 91,
+    "is_active": true
+  },
+  {
+    "code": "73",
+    "name": "CRJ-2",
+    "order": 73,
+    "is_active": true
+  },
+  {
+    "code": "38",
+    "name": "LEGACY 600",
+    "order": 35,
+    "is_active": false
+  },
+  {
+    "code": "1010",
+    "name": "GULFSTREAM450",
+    "order": 1010,
+    "is_active": true
+  },
+  {
+    "code": "111",
+    "name": "CH53GS",
+    "order": 30,
+    "is_active": true
+  },
+  {
+    "code": "224",
+    "name": "МИ-171",
+    "order": 224,
+    "is_active": true
+  },
+  {
+    "code": "708",
+    "name": "G-200",
+    "order": 708,
+    "is_active": true
+  },
+  {
+    "code": "95",
+    "name": "CRJ-7",
+    "order": 95,
+    "is_active": true
+  },
+  {
+    "code": "79",
+    "name": "B-772",
+    "order": 79,
+    "is_active": true
+  },
+  {
+    "code": "1",
+    "name": "А6-RJZ",
+    "order": 27,
+    "is_active": true
+  },
+  {
+    "code": "605",
+    "name": "CL-605",
+    "order": 605,
+    "is_active": true
+  },
+  {
+    "code": "202",
+    "name": "PRM1",
+    "order": 202,
+    "is_active": true
+  },
+  {
+    "code": "82",
+    "name": "B-763",
+    "order": 82,
+    "is_active": true
+  },
+  {
+    "code": "112",
+    "name": "RJ-85",
+    "order": 112,
+    "is_active": true
+  },
+  {
+    "code": "76",
+    "name": "A-319",
+    "order": 77,
+    "is_active": true
+  },
+  {
+    "code": "142",
+    "name": "ЯК-42",
+    "order": 142,
+    "is_active": true
+  },
+  {
+    "code": "212",
+    "name": "РС-12",
+    "order": 202,
+    "is_active": true
+  },
+  {
+    "code": "2",
+    "name": "А-321",
+    "order": 2,
+    "is_active": true
+  },
+  {
+    "code": "3",
+    "name": "Ил-86",
+    "order": 3,
+    "is_active": true
+  },
+  {
+    "code": "4",
+    "name": "Ил-76",
+    "order": 4,
+    "is_active": true
+  },
+  {
+    "code": "5",
+    "name": "Ту-134",
+    "order": 5,
+    "is_active": true
+  },
+  {
+    "code": "6",
+    "name": "Ту-154",
+    "order": 6,
+    "is_active": true
+  },
+  {
+    "code": "7",
+    "name": "А-300",
+    "order": 7,
+    "is_active": true
+  },
+  {
+    "code": "8",
+    "name": "А-320",
+    "order": 8,
+    "is_active": true
+  },
+  {
+    "code": "9",
+    "name": "A-320-N",
+    "order": 9,
+    "is_active": true
+  },
+  {
+    "code": "10",
+    "name": "A-330",
+    "order": 10,
+    "is_active": true
+  },
+  {
+    "code": "11",
+    "name": "B-787",
+    "order": 11,
+    "is_active": true
+  },
+  {
+    "code": "13",
+    "name": "A-321N",
+    "order": 13,
+    "is_active": true
+  },
+  {
+    "code": "14",
+    "name": "B-747",
+    "order": 14,
+    "is_active": true
+  },
+  {
+    "code": "15",
+    "name": "Ил-114",
+    "order": 15,
+    "is_active": true
+  },
+  {
+    "code": "16",
+    "name": "Falcon",
+    "order": 16,
+    "is_active": true
+  },
+  {
+    "code": "17",
+    "name": "Як-40",
+    "order": 17,
+    "is_active": true
+  },
+  {
+    "code": "18",
+    "name": "Як-26",
+    "order": 18,
+    "is_active": true
+  },
+  {
+    "code": "19",
+    "name": "Si-130",
+    "order": 19,
+    "is_active": true
+  },
+  {
+    "code": "20",
+    "name": "Si-140",
+    "order": 20,
+    "is_active": true
+  },
+  {
+    "code": "21",
+    "name": "B-777",
+    "order": 21,
+    "is_active": true
+  },
+  {
+    "code": "22",
+    "name": "Ан-24",
+    "order": 22,
+    "is_active": true
+  },
+  {
+    "code": "23",
+    "name": "Ан-12",
+    "order": 23,
+    "is_active": true
+  },
+  {
+    "code": "24",
+    "name": "Ан-124",
+    "order": 24,
+    "is_active": true
+  },
+  {
+    "code": "25",
+    "name": "Ан-72",
+    "order": 25,
+    "is_active": true
+  },
+  {
+    "code": "26",
+    "name": "Ан-224",
+    "order": 26,
+    "is_active": true
+  },
+  {
+    "code": "27",
+    "name": "Ан-30",
+    "order": 27,
+    "is_active": true
+  },
+  {
+    "code": "28",
+    "name": "Ми-8",
+    "order": 28,
+    "is_active": true
+  },
+  {
+    "code": "29",
+    "name": "Ту-204",
+    "order": 29,
+    "is_active": true
+  },
+  {
+    "code": "30",
+    "name": "Ил-96",
+    "order": 30,
+    "is_active": true
+  },
+  {
+    "code": "31",
+    "name": "Ил-18",
+    "order": 31,
+    "is_active": true
+  },
+  {
+    "code": "32",
+    "name": "Ан-22",
+    "order": 32,
+    "is_active": true
+  },
+  {
+    "code": "33",
+    "name": "B-787-800",
+    "order": 33,
+    "is_active": true
+  },
+  {
+    "code": "41",
+    "name": "B-738",
+    "order": 41,
+    "is_active": true
+  },
+  {
+    "code": "42",
+    "name": "B-757",
+    "order": 42,
+    "is_active": true
+  },
+  {
+    "code": "61",
+    "name": "Ан-26",
+    "order": 61,
+    "is_active": true
+  },
+  {
+    "code": "81",
+    "name": "DC-10",
+    "order": 81,
+    "is_active": true
+  },
+  {
+    "code": "101",
+    "name": "Beech-King-200",
+    "order": 101,
+    "is_active": true
+  },
+  {
+    "code": "121",
+    "name": "B-737",
+    "order": 121,
+    "is_active": true
+  },
+  {
+    "code": "122",
+    "name": "B-737-800",
+    "order": 122,
+    "is_active": true
+  },
+  {
+    "code": "123",
+    "name": "B-789",
+    "order": 123,
+    "is_active": true
+  },
+  {
+    "code": "124",
+    "name": "Ан-74",
+    "order": 124,
+    "is_active": true
+  },
+  {
+    "code": "125",
+    "name": "H25C",
+    "order": 125,
+    "is_active": true
+  },
+  {
+    "code": "126",
+    "name": "C-17",
+    "order": 126,
+    "is_active": true
+  },
+  {
+    "code": "127",
+    "name": "L-382",
+    "order": 127,
+    "is_active": true
+  },
+  {
+    "code": "128",
+    "name": "SCH-604",
+    "order": 128,
+    "is_active": true
+  },
+  {
+    "code": "129",
+    "name": "DHC-6",
+    "order": 129,
+    "is_active": true
+  },
+  {
+    "code": "130",
+    "name": "АН-124 РУСЛАН",
+    "order": 130,
+    "is_active": true
+  },
+  {
+    "code": "131",
+    "name": "CESSNA 525",
+    "order": 131,
+    "is_active": true
+  },
+  {
+    "code": "141",
+    "name": "А-340",
+    "order": 141,
+    "is_active": true
+  },
+  {
+    "code": "161",
+    "name": "FA-50",
+    "order": 161,
+    "is_active": true
+  },
+  {
+    "code": "181",
+    "name": "EC-135",
+    "order": 181,
+    "is_active": true
+  },
+  {
+    "code": "0",
+    "name": "Неизвестно",
+    "order": 0,
+    "is_active": true
+  },
+  {
+    "code": "51",
+    "name": "А-319",
+    "order": 51,
+    "is_active": true
+  },
+  {
+    "code": "707",
+    "name": "G-100",
+    "order": 707,
+    "is_active": true
+  },
+  {
+    "code": "888",
+    "name": "А-332",
+    "order": 888,
+    "is_active": true
+  },
+  {
+    "code": "133",
+    "name": "Е-35L",
+    "order": 133,
+    "is_active": true
+  },
+  {
+    "code": "203",
+    "name": "CL-601",
+    "order": 203,
+    "is_active": true
+  },
+  {
+    "code": "55",
+    "name": "A-400",
+    "order": 53,
+    "is_active": true
+  },
+  {
+    "code": "94",
+    "name": "LINEAGE-1000",
+    "order": 94,
+    "is_active": true
+  },
+  {
+    "code": "140",
+    "name": "C-295",
+    "order": 136,
+    "is_active": true
+  },
+  {
+    "code": "889",
+    "name": "TBM930",
+    "order": 889,
+    "is_active": true
+  },
+  {
+    "code": "132",
+    "name": "А-343",
+    "order": 132,
+    "is_active": true
+  },
+  {
+    "code": "200",
+    "name": "F2000",
+    "order": 200,
+    "is_active": true
+  },
+  {
+    "code": "67",
+    "name": "F2-TH",
+    "order": 67,
+    "is_active": true
+  },
+  {
+    "code": "892",
+    "name": "GLF6",
+    "order": 892,
+    "is_active": true
+  },
+  {
+    "code": "146",
+    "name": "C-146A",
+    "order": 146,
+    "is_active": true
+  },
+  {
+    "code": "890",
+    "name": "HS 125",
+    "order": 890,
+    "is_active": true
+  },
+  {
+    "code": "45",
+    "name": "RRJ-95",
+    "order": 45,
+    "is_active": true
+  },
+  {
+    "code": "777",
+    "name": "C25M",
+    "order": 777,
+    "is_active": true
+  },
+  {
+    "code": "180",
+    "name": "G-550",
+    "order": 180,
+    "is_active": true
+  },
+  {
+    "code": "135",
+    "name": "C-130",
+    "order": 135,
+    "is_active": true
+  },
+  {
+    "code": "204",
+    "name": "CRJ-100",
+    "order": 204,
+    "is_active": true
+  },
+  {
+    "code": "12",
+    "name": "B-762",
+    "order": 650,
+    "is_active": true
+  },
+  {
+    "code": "900",
+    "name": "ХАВКЕР-900",
+    "order": 12,
+    "is_active": true
+  },
+  {
+    "code": "318",
+    "name": "A-318",
+    "order": 318,
+    "is_active": true
+  },
+  {
+    "code": "1011",
+    "name": "L-45",
+    "order": 1011,
+    "is_active": true
+  },
+  {
+    "code": "332",
+    "name": "МИ-17",
+    "order": 10,
+    "is_active": true
+  },
+  {
+    "code": "71",
+    "name": "TC-450",
+    "order": 71,
+    "is_active": true
+  },
+  {
+    "code": "199",
+    "name": "CRJ-850",
+    "order": 199,
+    "is_active": true
+  },
+  {
+    "code": "998",
+    "name": "C25B",
+    "order": 2222,
+    "is_active": true
+  },
+  {
+    "code": "555",
+    "name": "ЧЕЛЕНДЖЕР",
+    "order": 30,
+    "is_active": true
+  },
+  {
+    "code": "500",
+    "name": "A-333",
+    "order": 1,
+    "is_active": true
+  },
+  {
+    "code": "999",
+    "name": "SU 95",
+    "order": 20,
+    "is_active": false
+  },
+  {
+    "code": "785",
+    "name": "CL-300",
+    "order": 785,
+    "is_active": true
+  },
+  {
+    "code": "341",
+    "name": "GL5T",
+    "order": 1,
+    "is_active": true
+  },
+  {
+    "code": "144",
+    "name": "ВЕ 40",
+    "order": 2,
+    "is_active": true
+  },
+  {
+    "code": "911",
+    "name": "C 510",
+    "order": 99,
+    "is_active": true
+  },
+  {
+    "code": "1201",
+    "name": "G-650",
+    "order": 1201,
+    "is_active": true
+  },
+  {
+    "code": "567",
+    "name": "LJ-45",
+    "order": 167,
+    "is_active": true
+  },
+  {
+    "code": "789",
+    "name": "CL-850",
+    "order": 234,
+    "is_active": true
+  },
+  {
+    "code": "66",
+    "name": "HAWKER-400",
+    "order": 66,
+    "is_active": true
+  },
+  {
+    "code": "333",
+    "name": "МИ-71Е",
+    "order": 333,
+    "is_active": true
+  },
+  {
+    "code": "995",
+    "name": "H-25B",
+    "order": 13,
+    "is_active": true
+  },
+  {
+    "code": "600",
+    "name": "G-5000",
+    "order": 1,
+    "is_active": true
+  },
+  {
+    "code": "7777",
+    "name": "B-707",
+    "order": 7777,
+    "is_active": true
+  },
+  {
+    "code": "10000",
+    "name": "LG-31",
+    "order": 123,
+    "is_active": true
+  },
+  {
+    "code": "1990",
+    "name": "GLEX-450",
+    "order": 1990,
+    "is_active": true
+  },
+  {
+    "code": "1203",
+    "name": "H-258",
+    "order": 1203,
+    "is_active": true
+  },
+  {
+    "code": "1000",
+    "name": "LEARJET35",
+    "order": 1,
+    "is_active": true
+  },
+  {
+    "code": "5555",
+    "name": "E-300",
+    "order": 10000,
+    "is_active": true
+  },
+  {
+    "code": "491",
+    "name": "СУ-95100",
+    "order": 491,
+    "is_active": true
+  },
+  {
+    "code": "969",
+    "name": "GLEX",
+    "order": 969,
+    "is_active": true
+  },
+  {
+    "code": "1202",
+    "name": "AN148",
+    "order": 1202,
+    "is_active": true
+  },
+  {
+    "code": "2028",
+    "name": "7M8",
+    "order": 2028,
+    "is_active": true
+  },
+  {
+    "code": "501",
+    "name": "АТР42-500МР",
+    "order": 1,
+    "is_active": true
+  },
+  {
+    "code": "8888",
+    "name": "CL350",
+    "order": 8898,
+    "is_active": true
+  },
+  {
+    "code": "226",
+    "name": "NDR",
+    "order": 226,
+    "is_active": true
+  },
+  {
+    "code": "534",
+    "name": "9NSSU",
+    "order": 1215,
+    "is_active": true
+  },
+  {
+    "code": "2025",
+    "name": "B-748",
+    "order": 2025,
+    "is_active": true
+  },
+  {
+    "code": "179",
+    "name": "G-500",
+    "order": 179,
+    "is_active": true
+  },
+  {
+    "code": "1984",
+    "name": "C172",
+    "order": 1,
+    "is_active": true
+  },
+  {
+    "code": "2022",
+    "name": "TU-204-300",
+    "order": 2022,
+    "is_active": true
+  },
+  {
+    "code": "1020",
+    "name": "SU-95",
+    "order": 1020,
+    "is_active": true
+  },
+  {
+    "code": "4222",
+    "name": "RRJ-95",
+    "order": 4222,
+    "is_active": true
+  },
+  {
+    "code": "4223",
+    "name": "C-650",
+    "order": 228,
+    "is_active": true
+  },
+  {
+    "code": "155",
+    "name": "737-8LJ",
+    "order": 25,
+    "is_active": true
+  },
+  {
+    "code": "8520",
+    "name": "737-8HC",
+    "order": 8520,
+    "is_active": true
+  },
+  {
+    "code": "3030",
+    "name": "FA-8X",
+    "order": 3030,
+    "is_active": false
+  },
+  {
+    "code": "1551",
+    "name": "G580ER",
+    "order": 1,
+    "is_active": true
+  },
+  {
+    "code": "1213",
+    "name": "HAWKER-800XP",
+    "order": 123,
+    "is_active": true
+  },
+  {
+    "code": "1150",
+    "name": "737-8Q8",
+    "order": 26,
+    "is_active": true
+  },
+  {
+    "code": "1919",
+    "name": "C-130J",
+    "order": 1919,
+    "is_active": true
+  },
+  {
+    "code": "3366",
+    "name": "E 550",
+    "order": 3366,
+    "is_active": true
+  },
+  {
+    "code": "2026",
+    "name": "A-332",
+    "order": 2026,
+    "is_active": true
+  },
+  {
+    "code": "152",
+    "name": "ПНР-4",
+    "order": 152,
+    "is_active": true
+  },
+  {
+    "code": "1999",
+    "name": "DH-8",
+    "order": 5,
+    "is_active": true
+  },
+  {
+    "code": "420",
+    "name": "DA-42",
+    "order": 1,
+    "is_active": true
+  },
+  {
+    "code": "2030",
+    "name": "E-145",
+    "order": 2030,
+    "is_active": true
+  },
+  {
+    "code": "52",
+    "name": "L4T",
+    "order": 52,
+    "is_active": true
+  },
+  {
+    "code": "2121",
+    "name": "G280",
+    "order": 202,
+    "is_active": true
+  },
+  {
+    "code": "77",
+    "name": "CODEX-1",
+    "order": 1,
+    "is_active": true
+  },
+  {
+    "code": "492",
+    "name": "DH8D",
+    "order": 492,
+    "is_active": true
+  },
+  {
+    "code": "2024",
+    "name": "TY-214",
+    "order": 2024,
+    "is_active": true
+  },
+  {
+    "code": "1223",
+    "name": "E35L",
+    "order": 1223,
+    "is_active": true
+  },
+  {
+    "code": "47",
+    "name": "GLF-5",
+    "order": 47,
+    "is_active": true
+  },
+  {
+    "code": "1222",
+    "name": "E-195",
+    "order": 1222,
+    "is_active": true
+  },
+  {
+    "code": "525",
+    "name": "BE 4W",
+    "order": 525,
+    "is_active": true
+  },
+  {
+    "code": "59",
+    "name": "A-359",
+    "order": 1,
+    "is_active": true
+  },
+  {
+    "code": "901",
+    "name": "F900EX",
+    "order": 901,
+    "is_active": true
+  },
+  {
+    "code": "66660",
+    "name": "G-6000",
+    "order": 66660,
+    "is_active": true
+  },
+  {
+    "code": "1515",
+    "name": "C-750",
+    "order": 150,
+    "is_active": true
+  },
+  {
+    "code": "1111",
+    "name": "L410",
+    "order": 1,
+    "is_active": true
+  },
+  {
+    "code": "102",
+    "name": "A-320",
+    "order": 1010,
+    "is_active": true
+  },
+  {
+    "code": "1414",
+    "name": "B-767",
+    "order": 122,
+    "is_active": true
+  },
+  {
+    "code": "120",
+    "name": "737-8LP",
+    "order": 13,
+    "is_active": true
+  },
+  {
+    "code": "9999",
+    "name": "A-340",
+    "order": 9999,
+    "is_active": true
+  },
+  {
+    "code": "160",
+    "name": "E-545",
+    "order": 140,
+    "is_active": true
+  },
+  {
+    "code": "96",
+    "name": "С-55В",
+    "order": 96,
+    "is_active": true
+  },
+  {
+    "code": "1234",
+    "name": "Y9",
+    "order": 1234,
+    "is_active": true
+  },
+  {
+    "code": "774",
+    "name": "ПИЛАТУС",
+    "order": 774,
+    "is_active": true
+  },
+  {
+    "code": "206",
+    "name": "Airbus H-215",
+    "order": 206,
+    "is_active": true
+  },
+  {
+    "code": "1550",
+    "name": "MITSUBISHI СRJ-200 ER",
+    "order": 1550,
+    "is_active": true
+  },
+  {
+    "code": "2029",
+    "name": "HA420",
+    "order": 2029,
+    "is_active": true
+  },
+  {
+    "code": "2525",
+    "name": "E55P",
+    "order": 2525,
+    "is_active": true
+  },
+  {
+    "code": "604",
+    "name": "CL-604",
+    "order": 604,
+    "is_active": true
+  },
+  {
+    "code": "13131",
+    "name": "GLEX",
+    "order": 13131,
+    "is_active": true
+  },
+  {
+    "code": "435",
+    "name": "F2TH",
+    "order": 30,
+    "is_active": true
+  },
+  {
+    "code": "3626",
+    "name": "YK42",
+    "order": 10,
+    "is_active": true
+  },
+  {
+    "code": "1333",
+    "name": "C-27",
+    "order": 1333,
+    "is_active": true
+  },
+  {
+    "code": "150",
+    "name": "Y-146",
+    "order": 147,
+    "is_active": true
+  },
+  {
+    "code": "1037",
+    "name": "EMB-300",
+    "order": 1037,
+    "is_active": true
+  },
+  {
+    "code": "2040",
+    "name": "CL-60",
+    "order": 2040,
+    "is_active": true
+  },
+  {
+    "code": "205",
+    "name": "737-MAX8",
+    "order": 200,
+    "is_active": true
+  },
+  {
+    "code": "213",
+    "name": "PC24",
+    "order": 213,
+    "is_active": true
+  },
+  {
+    "code": "700",
+    "name": "737-8GU",
+    "order": 321,
+    "is_active": true
+  },
+  {
+    "code": "5521",
+    "name": "R-66",
+    "order": 555,
+    "is_active": true
+  },
+  {
+    "code": "5012",
+    "name": "L410",
+    "order": 1,
+    "is_active": true
+  },
+  {
+    "code": "1212",
+    "name": "UP-CS301",
+    "order": 1,
+    "is_active": true
+  },
+  {
+    "code": "65",
+    "name": "T-20",
+    "order": 65,
+    "is_active": true
+  },
+  {
+    "code": "34",
+    "name": "E-95",
+    "order": 33,
+    "is_active": true
+  },
+  {
+    "code": "1717",
+    "name": "B 788",
+    "order": 1717,
+    "is_active": true
+  },
+  {
+    "code": "103",
+    "name": "B-375",
+    "order": 96,
+    "is_active": true
+  },
+  {
+    "code": "784",
+    "name": "CL-30",
+    "order": 784,
+    "is_active": false
+  },
+  {
+    "code": "741",
+    "name": "737-8AL",
+    "order": 741,
+    "is_active": true
+  },
+  {
+    "code": "350",
+    "name": "A-119",
+    "order": 1,
+    "is_active": true
+  },
+  {
+    "code": "50",
+    "name": "EA-50",
+    "order": 50,
+    "is_active": true
+  },
+  {
+    "code": "1921",
+    "name": "C 680",
+    "order": 1,
+    "is_active": true
+  },
+  {
+    "code": "1230",
+    "name": "737-8AS",
+    "order": 20,
+    "is_active": true
+  },
+  {
+    "code": "456",
+    "name": "737-8KN",
+    "order": 156,
+    "is_active": true
+  },
+  {
+    "code": "1617",
+    "name": "ГУЛФСТРЕАМ 650",
+    "order": 1617,
+    "is_active": true
+  }
+]

@@ -1,0 +1,26 @@
+
+
+services:
+  redis:
+    # Use the official Redis image (community) which is available on Docker Hub
+    image: redis:7
+    container_name: redis
+    ports:
+      - "6369:6379"
+    env_file:
+      - ../.env
+    # Pass requirepass from the root .env (REDIS_PASSWORD) at container runtime
+    # Use $$REDIS_PASSWORD so docker-compose does not interpolate it (passes $REDIS_PASSWORD into container)
+    command: ["sh", "-c", "redis-server --requirepass \"$$REDIS_PASSWORD\""]
+    volumes:
+      - redis-data:/data
+    networks:
+      - airport-network
+    restart: unless-stopped
+
+volumes:
+  redis-data:
+
+networks:
+  airport-network:
+    external: true

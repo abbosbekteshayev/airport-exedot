@@ -1,0 +1,152 @@
+[
+  {
+    "code": "1",
+    "order": 1,
+    "direction": "exit",
+    "translations": {
+      "uz": "Tranzit",
+      "ru": "Транзит"
+    },
+    "is_active": true
+  },
+  {
+    "code": "2",
+    "order": 2,
+    "direction": "exit",
+    "translations": {
+      "uz": "Xizmat safari",
+      "ru": "Служебная поездка"
+    },
+    "is_active": true
+  },
+  {
+    "code": "3",
+    "order": 3,
+    "direction": "exit",
+    "translations": {
+      "uz": "Mehmon safari",
+      "ru": "Гостевая поездка"
+    },
+    "is_active": true
+  },
+  {
+    "code": "4",
+    "order": 4,
+    "direction": "exit",
+    "translations": {
+      "uz": "Turizm",
+      "ru": "Туризм"
+    },
+    "is_active": true
+  },
+  {
+    "code": "5",
+    "order": 5,
+    "direction": "exit",
+    "translations": {
+      "uz": "O'qishga",
+      "ru": "На учёбу"
+    },
+    "is_active": true
+  },
+  {
+    "code": "6",
+    "order": 6,
+    "direction": "exit",
+    "translations": {
+      "uz": "Ishga",
+      "ru": "На работу"
+    },
+    "is_active": true
+  },
+  {
+    "code": "7",
+    "order": 7,
+    "direction": "exit",
+    "translations": {
+      "uz": "Dam olish va davolanish",
+      "ru": "На отдых и лечение"
+    },
+    "is_active": true
+  },
+  {
+    "code": "8",
+    "order": 8,
+    "direction": "exit",
+    "translations": {
+      "uz": "Doimiy yashash joyiga",
+      "ru": "На ПМЖ"
+    },
+    "is_active": true
+  },
+  {
+    "code": "9",
+    "order": 9,
+    "direction": "entry",
+    "translations": {
+      "uz": "Kirish",
+      "ru": "Въезд"
+    },
+    "is_active": true
+  },
+  {
+    "code": "10",
+    "order": 10,
+    "direction": "entry",
+    "translations": {
+      "uz": "Xizmat safari",
+      "ru": "Служебная поездка"
+    },
+    "is_active": true
+  },
+  {
+    "code": "11",
+    "order": 11,
+    "direction": "entry",
+    "translations": {
+      "uz": "Mehmon safari",
+      "ru": "Гостевая поездка"
+    },
+    "is_active": true
+  },
+  {
+    "code": "12",
+    "order": 12,
+    "direction": "entry",
+    "translations": {
+      "uz": "Turizm",
+      "ru": "Туризм"
+    },
+    "is_active": true
+  },
+  {
+    "code": "13",
+    "order": 13,
+    "direction": "entry",
+    "translations": {
+      "uz": "O'qish",
+      "ru": "Учёба"
+    },
+    "is_active": true
+  },
+  {
+    "code": "14",
+    "order": 14,
+    "direction": "entry",
+    "translations": {
+      "uz": "Ish",
+      "ru": "Работа"
+    },
+    "is_active": true
+  },
+  {
+    "code": "15",
+    "order": 15,
+    "direction": "entry",
+    "translations": {
+      "uz": "Dam olish va davolanish",
+      "ru": "Отдых и лечение"
+    },
+    "is_active": true
+  }
+]

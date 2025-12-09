@@ -1,0 +1,82 @@
+[
+  {
+    "code": "8",
+    "translations": {
+      "uz": "1 kun",
+      "ru": "сутки"
+    },
+    "is_active": true
+  },
+  {
+    "code": "9",
+    "translations": {
+      "uz": "3 kungacha",
+      "ru": "до 3-х дней"
+    },
+    "is_active": true
+  },
+  {
+    "code": "10",
+    "translations": {
+      "uz": "1 haftagacha",
+      "ru": "до 1-й недели"
+    },
+    "is_active": true
+  },
+  {
+    "code": "1",
+    "translations": {
+      "uz": "1 oygacha",
+      "ru": "до 1-го месяца"
+    },
+    "is_active": true
+  },
+  {
+    "code": "2",
+    "translations": {
+      "uz": "3 oygacha",
+      "ru": "до 3-х месяцев"
+    },
+    "is_active": true
+  },
+  {
+    "code": "3",
+    "translations": {
+      "uz": "6 oygacha",
+      "ru": "до 6-и месяцев"
+    },
+    "is_active": true
+  },
+  {
+    "code": "4",
+    "translations": {
+      "uz": "1 yilgacha",
+      "ru": "до 1-го года"
+    },
+    "is_active": true
+  },
+  {
+    "code": "5",
+    "translations": {
+      "uz": "2 yilgacha",
+      "ru": "до 2-х лет"
+    },
+    "is_active": true
+  },
+  {
+    "code": "6",
+    "translations": {
+      "uz": "3 yilgacha",
+      "ru": "до 3-х лет"
+    },
+    "is_active": true
+  },
+  {
+    "code": "7",
+    "translations": {
+      "uz": "3 yildan ortiq",
+      "ru": "свыше 3-х лет"
+    },
+    "is_active": true
+  }
+]

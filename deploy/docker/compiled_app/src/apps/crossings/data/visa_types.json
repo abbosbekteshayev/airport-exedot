@@ -1,0 +1,29 @@
+[
+  {
+    "code": "EV",
+    "translations": {
+      "uz": "Elektron viza",
+      "ru": "электронная виза"
+    },
+    "order": 1,
+    "is_active": true
+  },
+  {
+    "code": "US",
+    "translations": {
+      "uz": "Oddiy viza",
+      "ru": "обычная виза"
+    },
+    "order": 3,
+    "is_active": true
+  },
+  {
+    "code": "ET",
+    "translations": {
+      "uz": "Aviabilet",
+      "ru": "авиабилет"
+    },
+    "order": 4,
+    "is_active": true
+  }
+]

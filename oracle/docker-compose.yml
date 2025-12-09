@@ -1,0 +1,24 @@
+services:
+  oracle-db:
+    # Using a freely-available Oracle XE image to avoid registry authentication
+    # If you prefer the official Oracle Enterprise image, you must login to
+    # container-registry.oracle.com and accept licenses manually.
+    image: gvenzl/oracle-xe:latest
+    container_name: oracle-db
+    ports:
+      - "1521:1521"
+      - "5500:5500"
+    env_file:
+      - ../.env
+    volumes:
+      - oracle-data:/opt/oracle/oradata
+    networks:
+      - airport-network
+    restart: always
+
+volumes:
+  oracle-data:
+
+networks:
+  airport-network:
+    external: true

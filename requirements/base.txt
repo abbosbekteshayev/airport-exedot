@@ -1,0 +1,30 @@
+Django==5.2
+django-filter==25.1
+django-parler==2.3
+django-safedelete==1.4.1
+djangorestframework==3.16.1
+djangorestframework-simplejwt==5.3.0
+django-cors-headers==4.8.0
+drf-spectacular==0.28.0
+drf-spectacular-sidecar==2025.9.1
+drf-nested-routers==0.95.0
+PyJWT>=2.0,<2.10.0
+python-dotenv==1.1.1
+oracledb==3.3.0
+Pillow==11.3.0
+minio==7.2.16
+django-storages==1.14.6
+boto3==1.40.49
+requests==2.32.5
+django-parler-rest==2.2
+pytest==9.0.1
+Cython==3.2.1
+
+# WebSocket and Real-time Communication
+channels==4.1.0
+channels-redis==4.2.0
+daphne==4.1.2
+
+# Background Tasks
+celery==5.4.0
+redis==5.0.8

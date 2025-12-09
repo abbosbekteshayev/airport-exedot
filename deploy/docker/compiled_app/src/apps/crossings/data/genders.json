@@ -1,0 +1,26 @@
+[
+  {
+    "code": "M",
+    "translations": {
+      "uz": "Erkak",
+      "ru": "Мужчина"
+    },
+    "is_active": true
+  },
+  {
+    "code": "F",
+    "translations": {
+      "uz": "Ayol",
+      "ru": "Женщина"
+    },
+    "is_active": true
+  },
+  {
+    "code": "N",
+    "translations": {
+      "uz": "Aniq emas",
+      "ru": "Неопределено"
+    },
+    "is_active": true
+  }
+]

@@ -1,0 +1,752 @@
+[
+  {
+    "code": "TAS",
+    "country_code": "UZB",
+    "translations": {
+      "uz": "Toshkent",
+      "ru": "Ташкент"
+    },
+    "is_active": true,
+    "order": 1
+  },
+  {
+    "code": "SKD",
+    "country_code": "UZB",
+    "translations": {
+      "uz": "Samarqand",
+      "ru": "Самарканд"
+    },
+    "is_active": true,
+    "order": 2
+  },
+  {
+    "code": "BHK",
+    "country_code": "UZB",
+    "translations": {
+      "uz": "Buxoro",
+      "ru": "Бухара"
+    },
+    "is_active": true,
+    "order": 3
+  },
+  {
+    "code": "UGC",
+    "country_code": "UZB",
+    "translations": {
+      "uz": "Urganch",
+      "ru": "Ургенч"
+    },
+    "is_active": true,
+    "order": 4
+  },
+  {
+    "code": "NCU",
+    "country_code": "UZB",
+    "translations": {
+      "uz": "Nukus",
+      "ru": "Нукус"
+    },
+    "is_active": true,
+    "order": 5
+  },
+  {
+    "code": "FEG",
+    "country_code": "UZB",
+    "translations": {
+      "uz": "Farg'ona",
+      "ru": "Фергана"
+    },
+    "is_active": true,
+    "order": 6
+  },
+  {
+    "code": "AZN",
+    "country_code": "UZB",
+    "translations": {
+      "uz": "Andijon",
+      "ru": "Андижан"
+    },
+    "is_active": true,
+    "order": 7
+  },
+  {
+    "code": "NMA",
+    "country_code": "UZB",
+    "translations": {
+      "uz": "Namangan",
+      "ru": "Наманган"
+    },
+    "is_active": true,
+    "order": 8
+  },
+  {
+    "code": "TMJ",
+    "country_code": "UZB",
+    "translations": {
+      "uz": "Termiz",
+      "ru": "Термез"
+    },
+    "is_active": true,
+    "order": 9
+  },
+  {
+    "code": "KSQ",
+    "country_code": "UZB",
+    "translations": {
+      "uz": "Qarshi",
+      "ru": "Карши"
+    },
+    "is_active": true,
+    "order": 10
+  },
+  {
+    "code": "CIT",
+    "country_code": "UZB",
+    "translations": {
+      "uz": "Shymkent",
+      "ru": "Шымкент"
+    },
+    "is_active": true,
+    "order": 11
+  },
+  {
+    "code": "NVI",
+    "country_code": "UZB",
+    "translations": {
+      "uz": "Navoiy",
+      "ru": "Навои"
+    },
+    "is_active": true,
+    "order": 12
+  },
+  {
+    "code": "MOW",
+    "country_code": "RUS",
+    "translations": {
+      "uz": "Moskva",
+      "ru": "Москва"
+    },
+    "is_active": true,
+    "order": 13
+  },
+  {
+    "code": "LED",
+    "country_code": "RUS",
+    "translations": {
+      "uz": "Sankt-Peterburg",
+      "ru": "Санкт-Петербург"
+    },
+    "is_active": true,
+    "order": 14
+  },
+  {
+    "code": "SVX",
+    "country_code": "RUS",
+    "translations": {
+      "uz": "Yekaterinburg",
+      "ru": "Екатеринбург"
+    },
+    "is_active": true,
+    "order": 15
+  },
+  {
+    "code": "KZN",
+    "country_code": "RUS",
+    "translations": {
+      "uz": "Kazan",
+      "ru": "Казань"
+    },
+    "is_active": true,
+    "order": 16
+  },
+  {
+    "code": "KRR",
+    "country_code": "RUS",
+    "translations": {
+      "uz": "Krasnodar",
+      "ru": "Краснодар"
+    },
+    "is_active": true,
+    "order": 17
+  },
+  {
+    "code": "OVB",
+    "country_code": "RUS",
+    "translations": {
+      "uz": "Novosibirsk",
+      "ru": "Новосибирск"
+    },
+    "is_active": true,
+    "order": 18
+  },
+  {
+    "code": "AER",
+    "country_code": "RUS",
+    "translations": {
+      "uz": "Sochi",
+      "ru": "Сочи"
+    },
+    "is_active": true,
+    "order": 19
+  },
+  {
+    "code": "UFA",
+    "country_code": "RUS",
+    "translations": {
+      "uz": "Ufa",
+      "ru": "Уфа"
+    },
+    "is_active": true,
+    "order": 20
+  },
+  {
+    "code": "ALA",
+    "country_code": "KAZ",
+    "translations": {
+      "uz": "Almati",
+      "ru": "Алматы"
+    },
+    "is_active": true,
+    "order": 21
+  },
+  {
+    "code": "NQZ",
+    "country_code": "KAZ",
+    "translations": {
+      "uz": "Astana",
+      "ru": "Астана"
+    },
+    "is_active": true,
+    "order": 22
+  },
+  {
+    "code": "DYU",
+    "country_code": "TJK",
+    "translations": {
+      "uz": "Dushanbe",
+      "ru": "Душанбе"
+    },
+    "is_active": true,
+    "order": 23
+  },
+  {
+    "code": "FRU",
+    "country_code": "KGZ",
+    "translations": {
+      "uz": "Bishkek",
+      "ru": "Бишкек"
+    },
+    "is_active": true,
+    "order": 24
+  },
+  {
+    "code": "ASB",
+    "country_code": "TKM",
+    "translations": {
+      "uz": "Ashgabat",
+      "ru": "Ашхабад"
+    },
+    "is_active": true,
+    "order": 25
+  },
+  {
+    "code": "OSS",
+    "country_code": "KGZ",
+    "translations": {
+      "uz": "Osh",
+      "ru": "Ош"
+    },
+    "is_active": true,
+    "order": 26
+  },
+  {
+    "code": "IST",
+    "country_code": "TUR",
+    "translations": {
+      "uz": "Istanbul",
+      "ru": "Стамбул"
+    },
+    "is_active": true,
+    "order": 31
+  },
+  {
+    "code": "SAW",
+    "country_code": "TUR",
+    "translations": {
+      "uz": "Istanbul (Sabiha)",
+      "ru": "Стамбул (Сабиха)"
+    },
+    "is_active": true,
+    "order": 32
+  },
+  {
+    "code": "AYT",
+    "country_code": "TUR",
+    "translations": {
+      "uz": "Antalya",
+      "ru": "Анталья"
+    },
+    "is_active": true,
+    "order": 33
+  },
+  {
+    "code": "ESB",
+    "country_code": "TUR",
+    "translations": {
+      "uz": "Ankara",
+      "ru": "Анкара"
+    },
+    "is_active": true,
+    "order": 34
+  },
+  {
+    "code": "ADA",
+    "country_code": "TUR",
+    "translations": {
+      "uz": "Adana",
+      "ru": "Адана"
+    },
+    "is_active": true,
+    "order": 35
+  },
+  {
+    "code": "DXB",
+    "country_code": "ARE",
+    "translations": {
+      "uz": "Dubay",
+      "ru": "Дубай"
+    },
+    "is_active": true,
+    "order": 41
+  },
+  {
+    "code": "SHJ",
+    "country_code": "ARE",
+    "translations": {
+      "uz": "Sharjah",
+      "ru": "Шарджа"
+    },
+    "is_active": true,
+    "order": 42
+  },
+  {
+    "code": "AUH",
+    "country_code": "ARE",
+    "translations": {
+      "uz": "Abu-Dabi",
+      "ru": "Абу-Даби"
+    },
+    "is_active": true,
+    "order": 43
+  },
+  {
+    "code": "DOH",
+    "country_code": "QAT",
+    "translations": {
+      "uz": "Doha",
+      "ru": "Доха"
+    },
+    "is_active": true,
+    "order": 44
+  },
+  {
+    "code": "RUH",
+    "country_code": "SAU",
+    "translations": {
+      "uz": "Ar-Riyod",
+      "ru": "Эр-Рияд"
+    },
+    "is_active": true,
+    "order": 45
+  },
+  {
+    "code": "JED",
+    "country_code": "SAU",
+    "translations": {
+      "uz": "Jidda",
+      "ru": "Джидда"
+    },
+    "is_active": true,
+    "order": 46
+  },
+  {
+    "code": "MED",
+    "country_code": "SAU",
+    "translations": {
+      "uz": "Madina",
+      "ru": "Медина"
+    },
+    "is_active": true,
+    "order": 47
+  },
+  {
+    "code": "KWI",
+    "country_code": "KWT",
+    "translations": {
+      "uz": "Quvayt",
+      "ru": "Кувейт"
+    },
+    "is_active": true,
+    "order": 48
+  },
+  {
+    "code": "BAH",
+    "country_code": "BHR",
+    "translations": {
+      "uz": "Manama",
+      "ru": "Манама"
+    },
+    "is_active": true,
+    "order": 49
+  },
+  {
+    "code": "MCT",
+    "country_code": "OMN",
+    "translations": {
+      "uz": "Maskat",
+      "ru": "Маскат"
+    },
+    "is_active": true,
+    "order": 50
+  },
+  {
+    "code": "LHR",
+    "country_code": "GBR",
+    "translations": {
+      "uz": "London",
+      "ru": "Лондон"
+    },
+    "is_active": true,
+    "order": 56
+  },
+  {
+    "code": "CDG",
+    "country_code": "FRA",
+    "translations": {
+      "uz": "Parij",
+      "ru": "Париж"
+    },
+    "is_active": true,
+    "order": 57
+  },
+  {
+    "code": "FRA",
+    "country_code": "DEU",
+    "translations": {
+      "uz": "Frankfurt",
+      "ru": "Франкфурт"
+    },
+    "is_active": true,
+    "order": 58
+  },
+  {
+    "code": "MUC",
+    "country_code": "DEU",
+    "translations": {
+      "uz": "Myunxen",
+      "ru": "Мюнхен"
+    },
+    "is_active": true,
+    "order": 59
+  },
+  {
+    "code": "AMS",
+    "country_code": "NLD",
+    "translations": {
+      "uz": "Amsterdam",
+      "ru": "Амстердам"
+    },
+    "is_active": true,
+    "order": 60
+  },
+  {
+    "code": "VIE",
+    "country_code": "AUT",
+    "translations": {
+      "uz": "Vena",
+      "ru": "Вена"
+    },
+    "is_active": true,
+    "order": 61
+  },
+  {
+    "code": "PRG",
+    "country_code": "CZE",
+    "translations": {
+      "uz": "Praga",
+      "ru": "Прага"
+    },
+    "is_active": true,
+    "order": 62
+  },
+  {
+    "code": "WAW",
+    "country_code": "POL",
+    "translations": {
+      "uz": "Varshava",
+      "ru": "Варшава"
+    },
+    "is_active": true,
+    "order": 63
+  },
+  {
+    "code": "FCO",
+    "country_code": "ITA",
+    "translations": {
+      "uz": "Rim",
+      "ru": "Рим"
+    },
+    "is_active": true,
+    "order": 64
+  },
+  {
+    "code": "MXP",
+    "country_code": "ITA",
+    "translations": {
+      "uz": "Milan",
+      "ru": "Милан"
+    },
+    "is_active": true,
+    "order": 65
+  },
+  {
+    "code": "BCN",
+    "country_code": "ESP",
+    "translations": {
+      "uz": "Barselona",
+      "ru": "Барселона"
+    },
+    "is_active": true,
+    "order": 66
+  },
+  {
+    "code": "MAD",
+    "country_code": "ESP",
+    "translations": {
+      "uz": "Madrid",
+      "ru": "Мадрид"
+    },
+    "is_active": true,
+    "order": 67
+  },
+  {
+    "code": "PEK",
+    "country_code": "CHN",
+    "translations": {
+      "uz": "Pekin",
+      "ru": "Пекин"
+    },
+    "is_active": true,
+    "order": 76
+  },
+  {
+    "code": "PVG",
+    "country_code": "CHN",
+    "translations": {
+      "uz": "Shanxay",
+      "ru": "Шанхай"
+    },
+    "is_active": true,
+    "order": 77
+  },
+  {
+    "code": "CAN",
+    "country_code": "CHN",
+    "translations": {
+      "uz": "Guanchjou",
+      "ru": "Гуанчжоу"
+    },
+    "is_active": true,
+    "order": 78
+  },
+  {
+    "code": "XIY",
+    "country_code": "CHN",
+    "translations": {
+      "uz": "Si'an",
+      "ru": "Сиань"
+    },
+    "is_active": true,
+    "order": 79
+  },
+  {
+    "code": "URC",
+    "country_code": "CHN",
+    "translations": {
+      "uz": "Urumchi",
+      "ru": "Урумчи"
+    },
+    "is_active": true,
+    "order": 80
+  },
+  {
+    "code": "ICN",
+    "country_code": "KOR",
+    "translations": {
+      "uz": "Seul",
+      "ru": "Сеул"
+    },
+    "is_active": true,
+    "order": 81
+  },
+  {
+    "code": "NRT",
+    "country_code": "JPN",
+    "translations": {
+      "uz": "Tokio",
+      "ru": "Токио"
+    },
+    "is_active": true,
+    "order": 82
+  },
+  {
+    "code": "SIN",
+    "country_code": "SGP",
+    "translations": {
+      "uz": "Singapur",
+      "ru": "Сингапур"
+    },
+    "is_active": true,
+    "order": 83
+  },
+  {
+    "code": "BKK",
+    "country_code": "THA",
+    "translations": {
+      "uz": "Bangkok",
+      "ru": "Бангкок"
+    },
+    "is_active": true,
+    "order": 84
+  },
+  {
+    "code": "KUL",
+    "country_code": "MYS",
+    "translations": {
+      "uz": "Kuala-Lumpur",
+      "ru": "Куала-Лумпур"
+    },
+    "is_active": true,
+    "order": 85
+  },
+  {
+    "code": "DEL",
+    "country_code": "IND",
+    "translations": {
+      "uz": "Dehli",
+      "ru": "Дели"
+    },
+    "is_active": true,
+    "order": 86
+  },
+  {
+    "code": "BOM",
+    "country_code": "IND",
+    "translations": {
+      "uz": "Mumbai",
+      "ru": "Мумбаи"
+    },
+    "is_active": true,
+    "order": 87
+  },
+  {
+    "code": "ISB",
+    "country_code": "PAK",
+    "translations": {
+      "uz": "Islomobod",
+      "ru": "Исламабад"
+    },
+    "is_active": true,
+    "order": 88
+  },
+  {
+    "code": "KHI",
+    "country_code": "PAK",
+    "translations": {
+      "uz": "Karachi",
+      "ru": "Карачи"
+    },
+    "is_active": true,
+    "order": 89
+  },
+  {
+    "code": "KBL",
+    "country_code": "AFG",
+    "translations": {
+      "uz": "Kobul",
+      "ru": "Кабул"
+    },
+    "is_active": true,
+    "order": 90
+  },
+  {
+    "code": "MZR",
+    "country_code": "AFG",
+    "translations": {
+      "uz": "Mazori Sharif",
+      "ru": "Мазари-Шариф"
+    },
+    "is_active": true,
+    "order": 91
+  },
+  {
+    "code": "THR",
+    "country_code": "IRN",
+    "translations": {
+      "uz": "Tehron",
+      "ru": "Тегеран"
+    },
+    "is_active": true,
+    "order": 92
+  },
+  {
+    "code": "MHD",
+    "country_code": "IRN",
+    "translations": {
+      "uz": "Mashhad",
+      "ru": "Мешхед"
+    },
+    "is_active": true,
+    "order": 93
+  },
+  {
+    "code": "JFK",
+    "country_code": "USA",
+    "translations": {
+      "uz": "Nyu-York",
+      "ru": "Нью-Йорк"
+    },
+    "is_active": true,
+    "order": 96
+  },
+  {
+    "code": "LAX",
+    "country_code": "USA",
+    "translations": {
+      "uz": "Los-Anjeles",
+      "ru": "Лос-Анджелес"
+    },
+    "is_active": true,
+    "order": 97
+  },
+  {
+    "code": "MIA",
+    "country_code": "USA",
+    "translations": {
+      "uz": "Mayami",
+      "ru": "Майами"
+    },
+    "is_active": true,
+    "order": 98
+  },
+  {
+    "code": "YYZ",
+    "country_code": "CAN",
+    "translations": {
+      "uz": "Toronto",
+      "ru": "Торонто"
+    },
+    "is_active": true,
+    "order": 99
+  }
+]

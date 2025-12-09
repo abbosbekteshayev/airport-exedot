@@ -1,0 +1,98 @@
+[
+  {
+    "code": "IGDC",
+    "direction": "",
+    "is_uzb_document": false,
+    "is_active": true,
+    "requires_visa": false,
+    "order": 1,
+    "translations": {
+      "uz": "Xorijiy hujjat",
+      "ru": "Иностранный документ"
+    }
+  },
+  {
+    "code": "P",
+    "direction": "",
+    "is_uzb_document": true,
+    "is_active": true,
+    "requires_visa": false,
+    "order": 1,
+    "translations": {
+      "uz": "Pasport",
+      "ru": "Паспорт"
+    }
+  },
+  {
+    "code": "PD",
+    "direction": "",
+    "is_uzb_document": true,
+    "is_active": true,
+    "requires_visa": false,
+    "order": 3,
+    "translations": {
+      "uz": "Diplomatik pasport",
+      "ru": "Дипломатический паспорт"
+    }
+  },
+  {
+    "code": "PT",
+    "direction": "",
+    "is_uzb_document": true,
+    "is_active": true,
+    "requires_visa": false,
+    "order": 2,
+    "translations": {
+      "uz": "LBG hujjati",
+      "ru": "Документ ЛБГ"
+    }
+  },
+  {
+    "code": "RETS",
+    "direction": "",
+    "is_uzb_document": true,
+    "is_active": true,
+    "requires_visa": false,
+    "order": 4,
+    "translations": {
+      "uz": "Qaytib kelish sertifikati",
+      "ru": "Сертификат возвращения"
+    }
+  },
+  {
+    "code": "LRET",
+    "direction": "",
+    "is_uzb_document": false,
+    "is_active": true,
+    "requires_visa": false,
+    "order": 2,
+    "translations": {
+      "uz": "LBG uchun qaytish sertifikati",
+      "ru": "Сертификат возвращения ЛБГ"
+    }
+  },
+  {
+    "code": "LPT",
+    "direction": "",
+    "is_uzb_document": false,
+    "is_active": true,
+    "requires_visa": false,
+    "order": 3,
+    "translations": {
+      "uz": "LBG hujjati",
+      "ru": "Документ ЛБГ"
+    }
+  },
+  {
+    "code": "IU",
+    "direction": "",
+    "is_uzb_document": true,
+    "is_active": true,
+    "requires_visa": false,
+    "order": 1,
+    "translations": {
+      "uz": "ID-karta",
+      "ru": "ID-карта"
+    }
+  }
+]

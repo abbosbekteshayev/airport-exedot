@@ -1,0 +1,2472 @@
+[
+  {
+    "code": "UZB",
+    "translations": {
+      "uz": "O‘ZBEKISTON",
+      "ru": "УЗБЕКИСТАН"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 1
+  },
+  {
+    "code": "LBG",
+    "translations": {
+      "uz": "LBG",
+      "ru": "LBG"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 2
+  },
+  {
+    "code": "LGB",
+    "translations": {
+      "uz": "FUQAROLIGI BO‘LMAGAN SHAXS",
+      "ru": "ЛИЦО БЕЗ ГРАЖДАНСТВА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 3
+  },
+  {
+    "code": "ALB",
+    "translations": {
+      "uz": "ALBANIYA",
+      "ru": "АЛБАНИЯ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 4
+  },
+  {
+    "code": "AUT",
+    "translations": {
+      "uz": "AVSTRIYA",
+      "ru": "АВСТРИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 4
+  },
+  {
+    "code": "AUS",
+    "translations": {
+      "uz": "AVSTRALIYA",
+      "ru": "АВСТРАЛИЯ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 5
+  },
+  {
+    "code": "DZA",
+    "translations": {
+      "uz": "JAZOIR",
+      "ru": "АЛЖИР"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 5
+  },
+  {
+    "code": "GBR",
+    "translations": {
+      "uz": "BUYUK BRITANIYA",
+      "ru": "ВЕЛИКОБРИТАНИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 6
+  },
+  {
+    "code": "AGO",
+    "translations": {
+      "uz": "ANGOLA XALQ RESPUBLIKASI",
+      "ru": "НАРОДНАЯ РЕСПУБЛИКА АНГОЛА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 7
+  },
+  {
+    "code": "AND",
+    "translations": {
+      "uz": "ANDORRA",
+      "ru": "АНДОРРА"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 8
+  },
+  {
+    "code": "ATG",
+    "translations": {
+      "uz": "ANTIGUA VA BARBUDA",
+      "ru": "АНТИГУА И БАРБУДА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 9
+  },
+  {
+    "code": "ANT",
+    "translations": {
+      "uz": "NIDERLAND ANTIL OROLLARI",
+      "ru": "НИДЕРЛАНДСКИЕ АНТИЛЬСКИЕ ОСТРОВА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 10
+  },
+  {
+    "code": "MAC",
+    "translations": {
+      "uz": "MAKAO",
+      "ru": "МАКАО"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 11
+  },
+  {
+    "code": "ARG",
+    "translations": {
+      "uz": "ARGENTINA",
+      "ru": "АРГЕНТИНА"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 12
+  },
+  {
+    "code": "AFG",
+    "translations": {
+      "uz": "AFG‘ONISTON",
+      "ru": "АФГАНИСТАН"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 13
+  },
+  {
+    "code": "BHS",
+    "translations": {
+      "uz": "BAGAM OROLLARI",
+      "ru": "БАГАМСКИЕ ОСТРОВА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 14
+  },
+  {
+    "code": "BGD",
+    "translations": {
+      "uz": "BANGLADESH",
+      "ru": "БАНГЛАДЕШ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 15
+  },
+  {
+    "code": "BRB",
+    "translations": {
+      "uz": "BARBADOS",
+      "ru": "БАРБАДОС"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 16
+  },
+  {
+    "code": "BHR",
+    "translations": {
+      "uz": "BAXREYN",
+      "ru": "БАХРЕЙН"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 17
+  },
+  {
+    "code": "BEL",
+    "translations": {
+      "uz": "BELGIYA",
+      "ru": "БЕЛЬГИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 18
+  },
+  {
+    "code": "CIV",
+    "translations": {
+      "uz": "KOT-D`IVUAR",
+      "ru": "КОТ-Д`ИВУАР"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 19
+  },
+  {
+    "code": "BMU",
+    "translations": {
+      "uz": "BERMUD OROLLARI",
+      "ru": "БЕРМУДСКИЕ ОСТРОВА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 20
+  },
+  {
+    "code": "MHL",
+    "translations": {
+      "uz": "MARSHAL OROLLARI",
+      "ru": "МАРШАЛЛОВЫ ОСТРОВА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 20
+  },
+  {
+    "code": "MMR",
+    "translations": {
+      "uz": "MYANMA",
+      "ru": "МЬЯНМА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 21
+  },
+  {
+    "code": "BGR",
+    "translations": {
+      "uz": "BOLGARIYA",
+      "ru": "БОЛГАРИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 22
+  },
+  {
+    "code": "BOL",
+    "translations": {
+      "uz": "BOLIVIYA",
+      "ru": "БОЛИВИЯ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 23
+  },
+  {
+    "code": "BWA",
+    "translations": {
+      "uz": "BOTSVANA",
+      "ru": "БОТСВАНА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 24
+  },
+  {
+    "code": "BRA",
+    "translations": {
+      "uz": "BRAZILIYA",
+      "ru": "БРАЗИЛИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 25
+  },
+  {
+    "code": "BRN",
+    "translations": {
+      "uz": "BRUNEY-DORUSSALOM",
+      "ru": "БРУНЕЙ-ДАРУССАЛАМ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 26
+  },
+  {
+    "code": "BDI",
+    "translations": {
+      "uz": "BURUNDI",
+      "ru": "БУРУНДИ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 27
+  },
+  {
+    "code": "BTN",
+    "translations": {
+      "uz": "BUTAN",
+      "ru": "БУТАН"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 28
+  },
+  {
+    "code": "VAT",
+    "translations": {
+      "uz": "VATIKAN SHAHAR - DAVLATI",
+      "ru": "ВАТИКАН, ГОСУДАРСТВО-ГОРОД"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 29
+  },
+  {
+    "code": "HUN",
+    "translations": {
+      "uz": "VENGRIYA",
+      "ru": "ВЕНГРИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 30
+  },
+  {
+    "code": "VEN",
+    "translations": {
+      "uz": "VENESUELA",
+      "ru": "ВЕНЕСУЭЛА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 31
+  },
+  {
+    "code": "IMY",
+    "translations": {
+      "uz": "MEN OROLI",
+      "ru": "ОСТРОВ МЭН"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 32
+  },
+  {
+    "code": "VGB",
+    "translations": {
+      "uz": "BRITANIYA VIRGINIYA OROLLARI",
+      "ru": "ВИРГИНСКИЕ ОСТРОВА(БРИТАНСКИЕ)"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 33
+  },
+  {
+    "code": "VIR",
+    "translations": {
+      "uz": "VIRGINIYA OROLLARI",
+      "ru": "ВИРГИНСКИЕ ОСТРОВА(США)"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 34
+  },
+  {
+    "code": "VNM",
+    "translations": {
+      "uz": "VETNAM",
+      "ru": "ВЬЕТНАМ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 35
+  },
+  {
+    "code": "GAB",
+    "translations": {
+      "uz": "GABON",
+      "ru": "ГАБОН"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 36
+  },
+  {
+    "code": "GUY",
+    "translations": {
+      "uz": "GAYANA",
+      "ru": "ГАЙАНА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 37
+  },
+  {
+    "code": "GMB",
+    "translations": {
+      "uz": "GAMBIYA",
+      "ru": "ГАМБИЯ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 38
+  },
+  {
+    "code": "GHA",
+    "translations": {
+      "uz": "GANA",
+      "ru": "ГАНА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 39
+  },
+  {
+    "code": "GLP",
+    "translations": {
+      "uz": "GVADELUPA",
+      "ru": "ГВАДЕЛУПА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 40
+  },
+  {
+    "code": "GTM",
+    "translations": {
+      "uz": "GVATEMALA",
+      "ru": "ГВАТЕМАЛА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 41
+  },
+  {
+    "code": "GUF",
+    "translations": {
+      "uz": "FRANSIYA GVIANASI",
+      "ru": "ФРАНЦУЗСКАЯ ГВИАНА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 42
+  },
+  {
+    "code": "GIN",
+    "translations": {
+      "uz": "GVINEYA",
+      "ru": "ГВИНЕЯ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 43
+  },
+  {
+    "code": "GNQ",
+    "translations": {
+      "uz": "GVINEYA EKVATORIAL RESPUBLIKASI",
+      "ru": "РЕСПУБЛИКА ЭКВАТОРИАЛЬНАЯ ГВИНЕЯ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 44
+  },
+  {
+    "code": "GIB",
+    "translations": {
+      "uz": "GIBRALTAR",
+      "ru": "ГИБРАЛТАР"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 46
+  },
+  {
+    "code": "KIR",
+    "translations": {
+      "uz": "KIRIBATI",
+      "ru": "КИРИБАТИ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 47
+  },
+  {
+    "code": "NLD",
+    "translations": {
+      "uz": "NIDERLAND",
+      "ru": "НИДЕРЛАНДЫ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 48
+  },
+  {
+    "code": "HND",
+    "translations": {
+      "uz": "GONDURAS",
+      "ru": "ГОНДУРАС"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 49
+  },
+  {
+    "code": "BLZ",
+    "translations": {
+      "uz": "BELIZ",
+      "ru": "БЕЛИЗ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 50
+  },
+  {
+    "code": "MNE",
+    "translations": {
+      "uz": "CHERNOGORIYA",
+      "ru": "ЧЕРНОГОРИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 50
+  },
+  {
+    "code": "SRB",
+    "translations": {
+      "uz": "SERBIYA RESPUBLIKASI",
+      "ru": "РЕСПУБЛИКА СЕРБИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 50
+  },
+  {
+    "code": "GRD",
+    "translations": {
+      "uz": "GRENADA",
+      "ru": "ГРЕНАДА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 51
+  },
+  {
+    "code": "GRL",
+    "translations": {
+      "uz": "GRENLANDIYA",
+      "ru": "ГРЕНЛАНДИЯ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 52
+  },
+  {
+    "code": "GRC",
+    "translations": {
+      "uz": "GRETSIYA",
+      "ru": "ГРЕЦИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 53
+  },
+  {
+    "code": "GUM",
+    "translations": {
+      "uz": "GUAM",
+      "ru": "ГУАМ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 54
+  },
+  {
+    "code": "BEN",
+    "translations": {
+      "uz": "BENIN",
+      "ru": "БЕНИН"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 55
+  },
+  {
+    "code": "DNK",
+    "translations": {
+      "uz": "DANIYA",
+      "ru": "ДАНИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 56
+  },
+  {
+    "code": "ARE",
+    "translations": {
+      "uz": "BIRLASHGAN ARAB AMIRLIKLARI",
+      "ru": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 57
+  },
+  {
+    "code": "DMA",
+    "translations": {
+      "uz": "DOMINIKA",
+      "ru": "ДОМИНИКА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 58
+  },
+  {
+    "code": "EGY",
+    "translations": {
+      "uz": "MISR",
+      "ru": "ЕГИПЕТ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 59
+  },
+  {
+    "code": "COD",
+    "translations": {
+      "uz": "KONGO DEMOKRATIK RESPUBLIKASI",
+      "ru": "КОНГО ДЕМОКРАТИЧЕСКАЯ РЕСПУБЛИКА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 60
+  },
+  {
+    "code": "ZMB",
+    "translations": {
+      "uz": "ZAMBIYA",
+      "ru": "ЗАМБИЯ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 61
+  },
+  {
+    "code": "ESH",
+    "translations": {
+      "uz": "G‘ARBIY SAXARA",
+      "ru": "ЗАПАДНАЯ САХАРА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 62
+  },
+  {
+    "code": "CPV",
+    "translations": {
+      "uz": "КАБО ВЕРДЕ РЕСПУБЛИКА",
+      "ru": "КАБО ВЕРДЕ РЕСПУБЛИКА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 64
+  },
+  {
+    "code": "ISR",
+    "translations": {
+      "uz": "ISROIL",
+      "ru": "ИЗРАИЛЬ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 65
+  },
+  {
+    "code": "IND",
+    "translations": {
+      "uz": "HINDISTON",
+      "ru": "ИНДИЯ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 66
+  },
+  {
+    "code": "IDN",
+    "translations": {
+      "uz": "INDONEZIYA",
+      "ru": "ИНДОНЕЗИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 67
+  },
+  {
+    "code": "JOR",
+    "translations": {
+      "uz": "IORDANIYA",
+      "ru": "ИОРДАНИЯ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 68
+  },
+  {
+    "code": "IRQ",
+    "translations": {
+      "uz": "IROQ",
+      "ru": "ИРАК"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 69
+  },
+  {
+    "code": "IRN",
+    "translations": {
+      "uz": "ERON ISLOM RESPUBLIKASI",
+      "ru": "ИСЛАМСКАЯ РЕСПУБЛИКА ИРАН"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 70
+  },
+  {
+    "code": "IRL",
+    "translations": {
+      "uz": "IRLANDIYA",
+      "ru": "ИРЛАНДИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 71
+  },
+  {
+    "code": "ISL",
+    "translations": {
+      "uz": "ISLANDIYA",
+      "ru": "ИСЛАНДИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 72
+  },
+  {
+    "code": "ESP",
+    "translations": {
+      "uz": "ISPANIYA",
+      "ru": "ИСПАНИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 73
+  },
+  {
+    "code": "ITA",
+    "translations": {
+      "uz": "ITALIYA",
+      "ru": "ИТАЛИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 74
+  },
+  {
+    "code": "YEM",
+    "translations": {
+      "uz": "YEMEN",
+      "ru": "ЙЕМЕН"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 75
+  },
+  {
+    "code": "CYM",
+    "translations": {
+      "uz": "KAYMAN OROLLARI",
+      "ru": "КАЙМАНОВЫ ОСТРОВА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 77
+  },
+  {
+    "code": "KHM",
+    "translations": {
+      "uz": "KAMBODJA",
+      "ru": "КАМБОДЖА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 78
+  },
+  {
+    "code": "CMR",
+    "translations": {
+      "uz": "KAMERUN",
+      "ru": "КАМЕРУН"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 79
+  },
+  {
+    "code": "CAN",
+    "translations": {
+      "uz": "KANADA",
+      "ru": "КАНАДА"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 80
+  },
+  {
+    "code": "QAT",
+    "translations": {
+      "uz": "QATAR",
+      "ru": "КАТАР"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 81
+  },
+  {
+    "code": "KEN",
+    "translations": {
+      "uz": "KENIYA",
+      "ru": "КЕНИЯ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 83
+  },
+  {
+    "code": "CYP",
+    "translations": {
+      "uz": "KIPR",
+      "ru": "КИПР"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 84
+  },
+  {
+    "code": "CHN",
+    "translations": {
+      "uz": "XITOY",
+      "ru": "КИТАЙ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 85
+  },
+  {
+    "code": "COG",
+    "translations": {
+      "uz": "KONGO",
+      "ru": "КОНГО"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 87
+  },
+  {
+    "code": "KOR",
+    "translations": {
+      "uz": "KOREYA RESPUBLIKASI",
+      "ru": "РЕСПУБЛИКА КОРЕЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 88
+  },
+  {
+    "code": "PRK",
+    "translations": {
+      "uz": "НАРОДНО ДЕМОКРАТИЧЕСКАЯ РЕСПУБЛИКА КОРЕЯ",
+      "ru": "НАРОДНО ДЕМОКРАТИЧЕСКАЯ РЕСПУБЛИКА КОРЕЯ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 89
+  },
+  {
+    "code": "CRI",
+    "translations": {
+      "uz": "KOSTA-RIKA",
+      "ru": "КОСТА-РИКА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 90
+  },
+  {
+    "code": "CCK",
+    "translations": {
+      "uz": "KOKOS OROLLARI",
+      "ru": "КОКОСОВЫЕ ОСТРОВА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 91
+  },
+  {
+    "code": "CUB",
+    "translations": {
+      "uz": "KUBA",
+      "ru": "КУБА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 92
+  },
+  {
+    "code": "KWT",
+    "translations": {
+      "uz": "QUVAYT",
+      "ru": "КУВЕЙТ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 93
+  },
+  {
+    "code": "COK",
+    "translations": {
+      "uz": "KUKA OROLLARI",
+      "ru": "ОСТРОВА КУКА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 94
+  },
+  {
+    "code": "LSO",
+    "translations": {
+      "uz": "LESOTO",
+      "ru": "ЛЕСОТО"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 95
+  },
+  {
+    "code": "LBR",
+    "translations": {
+      "uz": "LIBERIYA",
+      "ru": "ЛИБЕРИЯ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 96
+  },
+  {
+    "code": "LBN",
+    "translations": {
+      "uz": "LIVAN",
+      "ru": "ЛИВАН"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 97
+  },
+  {
+    "code": "LIE",
+    "translations": {
+      "uz": "LIXTENSHTEYN",
+      "ru": "ЛИХТЕНШТЕЙН"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 98
+  },
+  {
+    "code": "MUS",
+    "translations": {
+      "uz": "MAVRIKIY",
+      "ru": "МАВРИКИЙ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 99
+  },
+  {
+    "code": "MRT",
+    "translations": {
+      "uz": "MAVRITANIYA",
+      "ru": "МАВРИТАНИЯ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 100
+  },
+  {
+    "code": "ROU",
+    "translations": {
+      "uz": "RUMINIYA",
+      "ru": "РУМЫНИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 100
+  },
+  {
+    "code": "MWI",
+    "translations": {
+      "uz": "MALAVI",
+      "ru": "МАЛАВИ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 101
+  },
+  {
+    "code": "B2C",
+    "translations": {
+      "uz": "ABHAZIYA",
+      "ru": "АБХАЗИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 102
+  },
+  {
+    "code": "MDG",
+    "translations": {
+      "uz": "MADAGASKAR",
+      "ru": "МАДАГАСКАР"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 102
+  },
+  {
+    "code": "MYS",
+    "translations": {
+      "uz": "MALAYZIYA",
+      "ru": "МАЛАЙЗИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 103
+  },
+  {
+    "code": "MLI",
+    "translations": {
+      "uz": "MALI",
+      "ru": "МАЛИ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 104
+  },
+  {
+    "code": "MDV",
+    "translations": {
+      "uz": "MALDIVI",
+      "ru": "МАЛЬДИВЫ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 105
+  },
+  {
+    "code": "MLT",
+    "translations": {
+      "uz": "MALTA",
+      "ru": "МАЛЬТА"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 106
+  },
+  {
+    "code": "MAR",
+    "translations": {
+      "uz": "MAROKKO",
+      "ru": "МАРОККО"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 107
+  },
+  {
+    "code": "MTQ",
+    "translations": {
+      "uz": "MARTINIKA",
+      "ru": "МАРТИНИКА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 108
+  },
+  {
+    "code": "MEX",
+    "translations": {
+      "uz": "MEKSIKA",
+      "ru": "МЕКСИКА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 109
+  },
+  {
+    "code": "FRO",
+    "translations": {
+      "uz": "FARER OROLLARI",
+      "ru": "ФАРЕРСКИЕ ОСТРОВА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 110
+  },
+  {
+    "code": "MOZ",
+    "translations": {
+      "uz": "MOZAMBIK",
+      "ru": "МОЗАМБИК"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 111
+  },
+  {
+    "code": "MCO",
+    "translations": {
+      "uz": "MONAKO",
+      "ru": "МОНАКО"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 112
+  },
+  {
+    "code": "MSR",
+    "translations": {
+      "uz": "MONTSERRAT",
+      "ru": "МОНТСЕРРАТ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 113
+  },
+  {
+    "code": "MNG",
+    "translations": {
+      "uz": "MO‘G‘ILISTON",
+      "ru": "МОНГОЛИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 114
+  },
+  {
+    "code": "NAM",
+    "translations": {
+      "uz": "NAMIBIYA",
+      "ru": "НАМИБИЯ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 115
+  },
+  {
+    "code": "NRU",
+    "translations": {
+      "uz": "NAURU",
+      "ru": "НАУРУ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 116
+  },
+  {
+    "code": "NIU",
+    "translations": {
+      "uz": "NIUE",
+      "ru": "НИУЭ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 117
+  },
+  {
+    "code": "NPL",
+    "translations": {
+      "uz": "NEPAL",
+      "ru": "НЕПАЛ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 118
+  },
+  {
+    "code": "NGA",
+    "translations": {
+      "uz": "NIGERIYA",
+      "ru": "НИГЕРИЯ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 119
+  },
+  {
+    "code": "NER",
+    "translations": {
+      "uz": "NIGER",
+      "ru": "НИГЕР"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 120
+  },
+  {
+    "code": "NIC",
+    "translations": {
+      "uz": "NIKARAGUA",
+      "ru": "НИКАРАГУА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 121
+  },
+  {
+    "code": "NZL",
+    "translations": {
+      "uz": "YANGI ZELANDIYA",
+      "ru": "НОВАЯ ЗЕЛАНДИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 122
+  },
+  {
+    "code": "NCL",
+    "translations": {
+      "uz": "YANGI KALEDONIYA",
+      "ru": "НОВАЯ КАЛЕДОНИЯ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 123
+  },
+  {
+    "code": "VUT",
+    "translations": {
+      "uz": "VANUATU",
+      "ru": "ВАНУАТУ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 124
+  },
+  {
+    "code": "NOR",
+    "translations": {
+      "uz": "NORVEGIYA",
+      "ru": "НОРВЕГИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 125
+  },
+  {
+    "code": "OMN",
+    "translations": {
+      "uz": "OMON",
+      "ru": "ОМАН"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 127
+  },
+  {
+    "code": "PAK",
+    "translations": {
+      "uz": "POKISTON",
+      "ru": "ПАКИСТАН"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 129
+  },
+  {
+    "code": "PAN",
+    "translations": {
+      "uz": "PANAMA",
+      "ru": "ПАНАМА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 130
+  },
+  {
+    "code": "PNG",
+    "translations": {
+      "uz": "PAPUA-YANGI GVINEYA",
+      "ru": "ПАПУА-НОВАЯ ГВИНЕЯ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 131
+  },
+  {
+    "code": "PRY",
+    "translations": {
+      "uz": "PARAGVAY",
+      "ru": "ПАРАГВАЙ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 132
+  },
+  {
+    "code": "PER",
+    "translations": {
+      "uz": "PERU",
+      "ru": "ПЕРУ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 133
+  },
+  {
+    "code": "PCN",
+    "translations": {
+      "uz": "PITKERN",
+      "ru": "ПИТКЭРН"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 134
+  },
+  {
+    "code": "PYF",
+    "translations": {
+      "uz": "FRANSIYA POLINEZIYASI",
+      "ru": "ФРАНЦУЗСКАЯ ПОЛИНЕЗИЯ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 135
+  },
+  {
+    "code": "POL",
+    "translations": {
+      "uz": "POLSHA",
+      "ru": "ПОЛЬША"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 136
+  },
+  {
+    "code": "PRT",
+    "translations": {
+      "uz": "PORTUGALIYA",
+      "ru": "ПОРТУГАЛИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 137
+  },
+  {
+    "code": "REU",
+    "translations": {
+      "uz": "REYUNON",
+      "ru": "РЕЮНЬОН"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 138
+  },
+  {
+    "code": "RWA",
+    "translations": {
+      "uz": "RUANDA",
+      "ru": "РУАНДА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 139
+  },
+  {
+    "code": "ROM",
+    "translations": {
+      "uz": "ROM",
+      "ru": "ROM"
+    },
+    "is_active": false,
+    "requires_visa": false,
+    "order": 140
+  },
+  {
+    "code": "SLV",
+    "translations": {
+      "uz": "SALVADOR",
+      "ru": "САЛЬВАДОР"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 141
+  },
+  {
+    "code": "WSM",
+    "translations": {
+      "uz": "SAMOA",
+      "ru": "САМОА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 142
+  },
+  {
+    "code": "SMR",
+    "translations": {
+      "uz": "SAN-MARINO",
+      "ru": "САН-МАРИНО"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 143
+  },
+  {
+    "code": "STP",
+    "translations": {
+      "uz": "SAN-TOME VA PRINSIPI",
+      "ru": "САН-ТОМЕ И ПРИНСИПИ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 144
+  },
+  {
+    "code": "SAU",
+    "translations": {
+      "uz": "SAUDIYA ARABISTONI",
+      "ru": "САУДОВСКАЯ АРАВИЯ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 145
+  },
+  {
+    "code": "SHN",
+    "translations": {
+      "uz": "MUQADDAS ELENA OROLI",
+      "ru": "ОСТРОВ СВЯТОЙ ЕЛЕНЫ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 146
+  },
+  {
+    "code": "SYC",
+    "translations": {
+      "uz": "SEYSHEL OROLLARI",
+      "ru": "СЕЙШЕЛЬСКИЕ ОСТРОВА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 147
+  },
+  {
+    "code": "SEN",
+    "translations": {
+      "uz": "SENEGAL",
+      "ru": "СЕНЕГАЛ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 148
+  },
+  {
+    "code": "SPM",
+    "translations": {
+      "uz": "SENT-PER VA MIKELON",
+      "ru": "СЕНТ-ПЬЕР И МИКЕЛОН"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 149
+  },
+  {
+    "code": "VCT",
+    "translations": {
+      "uz": "SENT-VINSENT VA GRENADINLAR",
+      "ru": "СЕНТ-ВИНСЕНТ И ГРЕНАДИНЫ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 150
+  },
+  {
+    "code": "KNA",
+    "translations": {
+      "uz": "SENT-KITS VA NEVIS",
+      "ru": "СЕНТ-КИТС И НЕВИС"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 151
+  },
+  {
+    "code": "LCA",
+    "translations": {
+      "uz": "SENT-LYUSIYA",
+      "ru": "СЕНТ-ЛЮСИЯ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 152
+  },
+  {
+    "code": "SGP",
+    "translations": {
+      "uz": "SINGAPUR",
+      "ru": "СИНГАПУР"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 153
+  },
+  {
+    "code": "SYR",
+    "translations": {
+      "uz": "SIRIYA ARAB RESPUBLIKASI",
+      "ru": "СИРИЙСКАЯ АРАБСКАЯ РЕСПУБЛИКА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 155
+  },
+  {
+    "code": "SOM",
+    "translations": {
+      "uz": "SOMALI",
+      "ru": "СОМАЛИ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 156
+  },
+  {
+    "code": "DJI",
+    "translations": {
+      "uz": "DJIBUTI",
+      "ru": "ДЖИБУТИ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 157
+  },
+  {
+    "code": "SDN",
+    "translations": {
+      "uz": "SUDAN",
+      "ru": "СУДАН"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 158
+  },
+  {
+    "code": "SUR",
+    "translations": {
+      "uz": "SURINAM",
+      "ru": "СУРИНАМ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 159
+  },
+  {
+    "code": "USA",
+    "translations": {
+      "uz": "AMERIKA QO‘SHMA SHTATLARI",
+      "ru": "СОЕДИНЁННЫЕ ШТАТЫ АМЕРИКИ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 160
+  },
+  {
+    "code": "THA",
+    "translations": {
+      "uz": "TAILAND",
+      "ru": "ТАИЛАНД"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 161
+  },
+  {
+    "code": "TWN",
+    "translations": {
+      "uz": "TAYVAN",
+      "ru": "ТАЙВАНЬ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 162
+  },
+  {
+    "code": "TMP",
+    "translations": {
+      "uz": "SHARQIY TIMOR",
+      "ru": "ВОСТОЧНЫЙ ТИМОР"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 163
+  },
+  {
+    "code": "TCA",
+    "translations": {
+      "uz": "TERKS VA KAYKOS OROLLARI",
+      "ru": "ОСТРОВА ТЕРКС И КАЙКОС"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 164
+  },
+  {
+    "code": "TTO",
+    "translations": {
+      "uz": "TRINIDAD VA TOBAGO",
+      "ru": "ТРИНИДАД И ТОБАГО"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 165
+  },
+  {
+    "code": "TGO",
+    "translations": {
+      "uz": "TOGO",
+      "ru": "ТОГО"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 166
+  },
+  {
+    "code": "TKL",
+    "translations": {
+      "uz": "TOKELAU",
+      "ru": "ТОКЕЛАУ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 167
+  },
+  {
+    "code": "TON",
+    "translations": {
+      "uz": "TONGA",
+      "ru": "ТОНГА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 168
+  },
+  {
+    "code": "TUN",
+    "translations": {
+      "uz": "TUNIS",
+      "ru": "ТУНИС"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 169
+  },
+  {
+    "code": "TUR",
+    "translations": {
+      "uz": "TURKIYA",
+      "ru": "ТУРЦИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 170
+  },
+  {
+    "code": "UGA",
+    "translations": {
+      "uz": "UGANDA",
+      "ru": "УГАНДА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 171
+  },
+  {
+    "code": "WLF",
+    "translations": {
+      "uz": "UOLLIS VA FUTUNA OROLLARI",
+      "ru": "ОСТРОВА УОЛЛИС И ФУТУНА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 172
+  },
+  {
+    "code": "URY",
+    "translations": {
+      "uz": "URUGVAY",
+      "ru": "УРУГВАЙ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 173
+  },
+  {
+    "code": "FJI",
+    "translations": {
+      "uz": "FIDJI",
+      "ru": "ФИДЖИ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 176
+  },
+  {
+    "code": "PHL",
+    "translations": {
+      "uz": "FILIPPIN",
+      "ru": "ФИЛИППИНЫ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 177
+  },
+  {
+    "code": "FIN",
+    "translations": {
+      "uz": "FINLYANDIYA",
+      "ru": "ФИНЛЯНДИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 178
+  },
+  {
+    "code": "FRA",
+    "translations": {
+      "uz": "FRANSIYA",
+      "ru": "ФРАНЦИЯ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 179
+  },
+  {
+    "code": "LKA",
+    "translations": {
+      "uz": "SHRI-LANKA",
+      "ru": "ШРИ-ЛАНКА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 180
+  },
+  {
+    "code": "CAF",
+    "translations": {
+      "uz": "MARKAZIY AFRIKA RESPUBLIKASI",
+      "ru": "ЦЕНТРАЛЬНОАФРИКАНСКАЯ РЕСПУБЛИКА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 181
+  },
+  {
+    "code": "RSA",
+    "translations": {
+      "uz": "JAR",
+      "ru": "ЮАР"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 182
+  },
+  {
+    "code": "TCD",
+    "translations": {
+      "uz": "CHAD",
+      "ru": "ЧАД"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 182
+  },
+  {
+    "code": "CZE",
+    "translations": {
+      "uz": "CHEXIYA RESPUBLIKASI",
+      "ru": "ЧЕШСКАЯ РЕСПУБЛИКА"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 183
+  },
+  {
+    "code": "CHL",
+    "translations": {
+      "uz": "CHILI",
+      "ru": "ЧИЛИ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 184
+  },
+  {
+    "code": "CHE",
+    "translations": {
+      "uz": "SHVEYSARIYA",
+      "ru": "ШВЕЙЦАРИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 185
+  },
+  {
+    "code": "SWE",
+    "translations": {
+      "uz": "SHVETSIYA",
+      "ru": "ШВЕЦИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 186
+  },
+  {
+    "code": "ECU",
+    "translations": {
+      "uz": "EKVADOR",
+      "ru": "ЭКВАДОР"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 187
+  },
+  {
+    "code": "ETH",
+    "translations": {
+      "uz": "EFIOPIYA",
+      "ru": "ЭФИОПИЯ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 188
+  },
+  {
+    "code": "YUG",
+    "translations": {
+      "uz": "YUGOSLAVIYA",
+      "ru": "ЮГОСЛАВИЯ"
+    },
+    "is_active": false,
+    "requires_visa": true,
+    "order": 189
+  },
+  {
+    "code": "ZWE",
+    "translations": {
+      "uz": "ZIMBABVE",
+      "ru": "ЗИМБАБВЕ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 190
+  },
+  {
+    "code": "ZAF",
+    "translations": {
+      "uz": "JANUBIY AFRIKA RESPUBLIKASI",
+      "ru": "ЮЖНО-АФРИКАНСКАЯ РЕСПУБЛИКА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 191
+  },
+  {
+    "code": "JAM",
+    "translations": {
+      "uz": "YAMAYKA",
+      "ru": "ЯМАЙКА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 192
+  },
+  {
+    "code": "JPN",
+    "translations": {
+      "uz": "YAPONIYA",
+      "ru": "ЯПОНИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 193
+  },
+  {
+    "code": "BVT",
+    "translations": {
+      "uz": "BUVE OROLI",
+      "ru": "ОСТРОВ БУВЕ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 194
+  },
+  {
+    "code": "SJM",
+    "translations": {
+      "uz": "SHPITSBERGEN VA YAN-MAYEN OROLLARI",
+      "ru": "ОСТРОВА ШПИЦБЕРГЕН И ЯН-МАЙЕН"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 197
+  },
+  {
+    "code": "PSE",
+    "translations": {
+      "uz": "PALESTINA",
+      "ru": "ПАЛЕСТИНА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 198
+  },
+  {
+    "code": "AIA",
+    "translations": {
+      "uz": "ANGILYA",
+      "ru": "АНГИЛЬЯ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 199
+  },
+  {
+    "code": "TUV",
+    "translations": {
+      "uz": "TUVALU",
+      "ru": "ТУВАЛУ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 200
+  },
+  {
+    "code": "000",
+    "translations": {
+      "uz": "000",
+      "ru": "000"
+    },
+    "is_active": false,
+    "requires_visa": true,
+    "order": 203
+  },
+  {
+    "code": "RUS",
+    "translations": {
+      "uz": "ROSSIYA FEDERATSIYASI",
+      "ru": "РОССИЙСКАЯ ФЕДЕРАЦИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 204
+  },
+  {
+    "code": "KAZ",
+    "translations": {
+      "uz": "QOZOG‘ISTON",
+      "ru": "КАЗАХСТАН"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 205
+  },
+  {
+    "code": "TKM",
+    "translations": {
+      "uz": "TURKMANISTON",
+      "ru": "ТУРКМЕНИСТАН"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 206
+  },
+  {
+    "code": "DEU",
+    "translations": {
+      "uz": "OLMONIYA",
+      "ru": "ГЕРМАНИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 207
+  },
+  {
+    "code": "KGZ",
+    "translations": {
+      "uz": "QIRG‘IZISTON",
+      "ru": "КЫРГЫЗСТАН"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 208
+  },
+  {
+    "code": "MDA",
+    "translations": {
+      "uz": "MOLDOVA RESPUBLIKASI",
+      "ru": "РЕСПУБЛИКА МОЛДОВА"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 209
+  },
+  {
+    "code": "RKS",
+    "translations": {
+      "uz": "KOSOVO RESPUBLIKASI",
+      "ru": "РЕСПУБЛИКА КОСОВО"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 210
+  },
+  {
+    "code": "UKR",
+    "translations": {
+      "uz": "UKRAINA",
+      "ru": "УКРАИНА"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 211
+  },
+  {
+    "code": "BLR",
+    "translations": {
+      "uz": "BELORUS",
+      "ru": "БЕЛАРУСЬ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 212
+  },
+  {
+    "code": "GEO",
+    "translations": {
+      "uz": "GRUZIYA",
+      "ru": "ГРУЗИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 213
+  },
+  {
+    "code": "ARM",
+    "translations": {
+      "uz": "ARMANISTON",
+      "ru": "АРМЕНИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 214
+  },
+  {
+    "code": "AZE",
+    "translations": {
+      "uz": "OZARBAYJON",
+      "ru": "АЗЕРБАЙДЖАН"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 215
+  },
+  {
+    "code": "TJK",
+    "translations": {
+      "uz": "TOJIKISTON",
+      "ru": "ТАДЖИКИСТАН"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 216
+  },
+  {
+    "code": "LTU",
+    "translations": {
+      "uz": "LITVA",
+      "ru": "ЛИТВА"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 217
+  },
+  {
+    "code": "LVA",
+    "translations": {
+      "uz": "LATVIYA",
+      "ru": "ЛАТВИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 218
+  },
+  {
+    "code": "EST",
+    "translations": {
+      "uz": "ESTONIYA",
+      "ru": "ЭСТОНИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 219
+  },
+  {
+    "code": "ERI",
+    "translations": {
+      "uz": "ERITREYA",
+      "ru": "ЭРИТРЕЯ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 220
+  },
+  {
+    "code": "BFA",
+    "translations": {
+      "uz": "BURKINA-FASO",
+      "ru": "БУРКИНА-ФАСО"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 221
+  },
+  {
+    "code": "BIH",
+    "translations": {
+      "uz": "BOSNIYA VA GERSEGOVINA",
+      "ru": "БОСНИЯ И ГЕРЦЕГОВИНА"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 222
+  },
+  {
+    "code": "SWZ",
+    "translations": {
+      "uz": "SVAZILEND",
+      "ru": "СВАЗИЛЕНД"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 223
+  },
+  {
+    "code": "HRV",
+    "translations": {
+      "uz": "XARVATIYA",
+      "ru": "ХОРВАТИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 224
+  },
+  {
+    "code": "SVN",
+    "translations": {
+      "uz": "SLOVENIYA",
+      "ru": "СЛОВЕНИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 225
+  },
+  {
+    "code": "MKD",
+    "translations": {
+      "uz": "MAKEDONIYA",
+      "ru": "МАКЕДОНИЯ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 226
+  },
+  {
+    "code": "PLW",
+    "translations": {
+      "uz": "PALAU",
+      "ru": "ПАЛАУ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 228
+  },
+  {
+    "code": "SCG",
+    "translations": {
+      "uz": "SCG",
+      "ru": "SCG"
+    },
+    "is_active": false,
+    "requires_visa": true,
+    "order": 229
+  },
+  {
+    "code": "SVK",
+    "translations": {
+      "uz": "SLOVAKIYA",
+      "ru": "СЛОВАКИЯ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 230
+  },
+  {
+    "code": "LAO",
+    "translations": {
+      "uz": "LAOS XALQ DEMOKRATIK RESPUBLIKASI",
+      "ru": "ЛАОССКАЯ НАРОДНО-ДЕМОКРАТИЧЕСКАЯ РЕСПУБЛИКА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 231
+  },
+  {
+    "code": "LBY",
+    "translations": {
+      "uz": "LIVIYA ARAB JAMAXIRIYASI",
+      "ru": "ЛИВИЙСКАЯ АРАБСКАЯ ДЖАМАХИРИЯ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 232
+  },
+  {
+    "code": "HTI",
+    "translations": {
+      "uz": "GAITI",
+      "ru": "ГАИТИ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 234
+  },
+  {
+    "code": "GNB",
+    "translations": {
+      "uz": "GVINEYA-BISAU",
+      "ru": "ГВИНЕЯ-БИСАУ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 235
+  },
+  {
+    "code": "DOM",
+    "translations": {
+      "uz": "DOMINIKAN RESPUBLIKASI",
+      "ru": "ДОМИНИКАНСКАЯ РЕСПУБЛИКА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 236
+  },
+  {
+    "code": "COM",
+    "translations": {
+      "uz": "KOMOR OROLLARI",
+      "ru": "КОМОРСКИЕ ОСТРОВА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 237
+  },
+  {
+    "code": "LUX",
+    "translations": {
+      "uz": "LYUKSEMBURG",
+      "ru": "ЛЮКСЕМБУРГ"
+    },
+    "is_active": true,
+    "requires_visa": false,
+    "order": 238
+  },
+  {
+    "code": "FSM",
+    "translations": {
+      "uz": "MIKRONEZIYA FEDERATIV SHTATLARI",
+      "ru": "МИКРОНЕЗИЯ, ФЕДЕРАТИВНЫЕ ШТАТЫ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 239
+  },
+  {
+    "code": "PRI",
+    "translations": {
+      "uz": "PUERTO-RIKO",
+      "ru": "ПУЭРТО-РИКО"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 240
+  },
+  {
+    "code": "ASM",
+    "translations": {
+      "uz": "AMERIKALI SAMOA",
+      "ru": "АМЕРИКАНСКОЕ САМОА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 241
+  },
+  {
+    "code": "SLB",
+    "translations": {
+      "uz": "SOLOMONOV OROLLARI",
+      "ru": "СОЛОМОНОВЫ ОСТРОВА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 242
+  },
+  {
+    "code": "SLE",
+    "translations": {
+      "uz": "SERRA-LEONE",
+      "ru": "СЬЕРРА-ЛЕОНЕ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 243
+  },
+  {
+    "code": "HKG",
+    "translations": {
+      "uz": "GONKONG",
+      "ru": "ГОНКОНГ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 244
+  },
+  {
+    "code": "TZA",
+    "translations": {
+      "uz": "TANZANIYA BIRLASHGAN RESPUBLIKASI",
+      "ru": "ОБЪЕДИНЕННАЯ РЕСПУБЛИКА ТАНЗАНИЯ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 245
+  },
+  {
+    "code": "FLK",
+    "translations": {
+      "uz": "FOLKLEND OROLLARI",
+      "ru": "ФОЛКЛЕНДСКИЕ ОСТРОВА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 246
+  },
+  {
+    "code": "HMD",
+    "translations": {
+      "uz": "XERD VA MAKDONALD OROLLARI",
+      "ru": "ОСТРОВ ХЕРД И ОСТРОВА МАКДОНАЛЬД"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 247
+  },
+  {
+    "code": "ZAR",
+    "translations": {
+      "uz": "ZOIR RESPUBLIKASI",
+      "ru": "РЕСПУБЛИКА ЗАИР"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 303
+  },
+  {
+    "code": "KOL",
+    "translations": {
+      "uz": "KOL",
+      "ru": "KOL"
+    },
+    "is_active": false,
+    "requires_visa": true,
+    "order": 1000
+  },
+  {
+    "code": "ABW",
+    "translations": {
+      "uz": "ARUBA",
+      "ru": "АРУБА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 1254
+  },
+  {
+    "code": "MNP",
+    "translations": {
+      "uz": "SHIMOLIY MARIAN OROLLARI",
+      "ru": "СЕВЕРНЫЕ МАРИАНСКИЕ ОСТРОВА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 1255
+  },
+  {
+    "code": "NTZ",
+    "translations": {
+      "uz": "NTZ",
+      "ru": "NTZ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 1256
+  },
+  {
+    "code": "NFK",
+    "translations": {
+      "uz": "NORFOLK OROLI",
+      "ru": "ОСТРОВ НОРФОЛК"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 1257
+  },
+  {
+    "code": "MYT",
+    "translations": {
+      "uz": "MAYOTTA",
+      "ru": "МАЙОТТА"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 1258
+  },
+  {
+    "code": "COL",
+    "translations": {
+      "uz": "KOLUMBIYA",
+      "ru": "КОЛУМБИЯ"
+    },
+    "is_active": true,
+    "requires_visa": true,
+    "order": 1259
+  }
+]

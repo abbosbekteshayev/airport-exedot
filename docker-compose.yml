@@ -1,0 +1,30 @@
+
+
+services:
+  my-python-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: my-python-app
+    env_file:
+      - .env
+    # Do not mount the host `deploy/docker/compiled_app/src` at runtime.
+    # Mounting the host-compiled artifacts overlays the image files and can
+    # introduce binary wheel/.so incompatibilities (host built for a
+    # different Python version). Build the app inside the image and let the
+    # container use the built artifacts.
+    ports:
+      - "8000:8000"  # если приложение слушает HTTP
+    networks:
+      - airport-network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "manage.py", "check"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 10s
+
+networks:
+  airport-network:
+    external: true

@@ -1,0 +1,38 @@
+[
+  {
+    "code": "AIR",
+    "trip_type_code": "AIR",
+    "translations": {
+      "uz": "Havo",
+      "ru": "Авиационный"
+    },
+    "is_active": true
+  },
+  {
+    "code": "JD",
+    "trip_type_code": "JD",
+    "translations": {
+      "uz": "Temir yo'l",
+      "ru": "Железнодорожный"
+    },
+    "is_active": true
+  },
+  {
+    "code": "RIV",
+    "trip_type_code": "RIV",
+    "translations": {
+      "uz": "Daryo",
+      "ru": "Речной"
+    },
+    "is_active": true
+  },
+  {
+    "code": "AVT",
+    "trip_type_code": "AVT",
+    "translations": {
+      "uz": "Avtoyo'l",
+      "ru": "Автодорожный"
+    },
+    "is_active": true
+  }
+]
