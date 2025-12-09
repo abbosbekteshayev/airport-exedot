@@ -3,6 +3,9 @@ minio/
 redis/
 nginx/
 oracle/
+promtail/
+grafana/
+
 
 # --- Node.js (если используется) ---
 node_modules/
